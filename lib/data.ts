@@ -28,7 +28,7 @@ export const mockMatches: Match[] = [
     homeTeam: 'บาร์เซโลน่า',
     awayTeam: 'เรอัล มาดริด',
     homeScore: 0,
-    awayScore: 0,
+    awayScore: 15,
     status: 'scheduled',
     time: '03:00'
   },
